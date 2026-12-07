@@ -121,15 +121,12 @@ Measured on the release of 2026-08-04.
 ## Getting it
 
 **[Book a live demo](https://eyalsec.com/contact)** and we run it on your own
-application with you. There is no self-serve plan and no trial. `es-chromium`
-arrives through the EyalSec dashboard, enabled per account as part of a plan.
+application with you. `es-chromium`
+arrives through the EyalSec dashboard, enabled per account on request.
 
 ## Learn more
 
 - **[Documentation](https://eyalsec.com/docs)**: install, read events, write rules
-- **[Research](https://eyalsec.com/research)**: write-ups from EyalSec
-- **[Vulnerability guides](https://eyalsec.com/vulnerabilities)**: injection
-  classes explained, with fixes
 
 ## Support and security
 
